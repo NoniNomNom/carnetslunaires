@@ -1,9 +1,9 @@
 from PIL import Image, ImageDraw
 
-number = 29
+number = 30
 
-book1 = "/scholomance3.jpg"
-book2 = "/malegaze.jpg"
+book1 = "/eversion.jpg"
+book2 = "/alfie.jpg"
 
 # Paths to your two images
 image1_path = "C:/Users/devos/carnetslunaires/content/posts/notules-" + str(number) + book1
