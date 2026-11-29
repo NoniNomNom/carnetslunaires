@@ -1,7 +1,7 @@
 ---
 title: 'Notules (30) - Alastair Reynolds, Christopher Bouix'
 date: 2026-11-29
-draft: false
+draft: true
 tags: ['Liste', "SFFF", "Le Livre De Poche", "Alastair Reynolds", "Au Diable Vauvert", "Les Poches du Diable", 'Christopher Bouix']
 comments:
     id: ''
