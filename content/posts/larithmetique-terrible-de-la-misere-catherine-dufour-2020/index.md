@@ -1,9 +1,9 @@
 ---
-title: 'L''Arithmétique terrible de la misère - Catherine Dufour'
+title: "L'Arithmétique terrible de la misère - Catherine Dufour"
 date: Mon, 13 Sep 2021 14:38:19 +0000
 draft: false
 comments:
-    id: '3mzgij5sv5c2y'
+    id: '3n3uipdwnis2n'
 tags: ['Avis', 'Catherine Dufour', 'Nouvelles', 'SFFF', "Le Bélial'"]
 cover: 
     image: "arithmetique.jpg"
@@ -20,3 +20,5 @@ Certaines nouvelles sont tout de même particulièrement cyniques, comme _Pâles
 L'ouvrage est parsemé d'encarts (_Glamourissime !_) qui rappellent nommément [une invention de Ken Liu]({{< ref "lhomme-qui-mit-fin-a-lhistoire-ken-liu-2016" >}}), mais salie, dévoyée, comme la publicité sait si bien faire avec ce qui est beau. _Oreille amère_ est un peu dans la même veine, quand il s'agit de récupérer des pratiques innocentes à des fins dégueulasses. Le volet science-fictionnel du recueil s'achève avec deux nouvelles penchant vers le polar, dans lesquelles les dominations de genre sont inversées, pour un résultat très intéressant : _Un temps chaud et lourd comme une paire de seins_ (bizarrement déjà présente dans l'_Accroissement mathématique du plaisir_, recueil précédent de l'autrice), suivi de _La tête raclant la lune_.
 
 Enfin, il y a les appendices, hors de la science-fiction : _La vie sexuelle d'Alfred de M._, une courte biographie dans laquelle Musset en prend pour son grade, et _Coucou les filles !_, précédé d'un disclaimer bienvenu. Cette nouvelle mériterait un billet à elle-seule, tellement l'exercice de réponse à _American Psycho_ (de Bret Easton Ellis), agit comme un révélateur. Ce livre, je me souviens très bien l'avoir lu, trouvé perturbant à plus d'un titre, puis rangé dans ma bibliothèque sans plus y penser. Catherine Dufour nous invite au contraire à y repenser un grand coup, dans un texte insoutenable mais nécessaire. C'est très bien vu.
+
+*Sortie : 2020*
