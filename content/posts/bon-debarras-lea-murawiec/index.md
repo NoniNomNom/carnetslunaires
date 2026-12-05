@@ -4,7 +4,7 @@ date: 2026-12-05
 draft: false
 tags: ['Avis', 'Léa Murawiec', 'BD', 'SFFF', 'Éditions 2042']
 comments:
-    id: ''
+    id: '3n3w556zzv22k'
 cover: 
     image: "bon_debarras.jpg"
     hidden: true
