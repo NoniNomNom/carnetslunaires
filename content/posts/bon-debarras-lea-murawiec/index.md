@@ -1,7 +1,7 @@
 ---
 title: 'Bon débarras - Léa Murawiec'
-date: 2026-11-08
-draft: true
+date: 2026-12-05
+draft: false
 tags: ['Avis', 'Léa Murawiec', 'BD', 'SFFF', 'Éditions 2042']
 comments:
     id: ''
