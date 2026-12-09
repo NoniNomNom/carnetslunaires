@@ -1,7 +1,7 @@
 ---
 title: 'Notules (29) - Naomi Novik, Azélie Fayolle'
-date: 2026-11-12
-draft: true
+date: 2026-12-09
+draft: false
 tags: ['Liste', 'Naomi Novik', 'Scholomance', "J'ai Lu", "SFFF", 'Azélie Fayolle', 'Essai', 'Divergences']
 comments:
     id: ''
