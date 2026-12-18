@@ -2,46 +2,115 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/carnetslunaires/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/christian-bourgois-%C3%A9diteur/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/club-de-lecture/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/posts/club-enchante/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/emily-st.-john-mandel/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/folio/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/le-livre-de-poche/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/listes/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/posts/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/roman/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/sfff/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/thomas-d.-lee/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/tracy-chevalier/</loc>
+    <lastmod>2026-12-15T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/ann-leckie/</loc>
+    <lastmod>2026-12-10T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/avis/</loc>
+    <lastmod>2026-12-10T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/lgbt/</loc>
+    <lastmod>2026-12-10T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/nouveaux-mill%C3%A9naires/</loc>
+    <lastmod>2026-12-10T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/posts/provenance-ann-leckie/</loc>
+    <lastmod>2026-12-10T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/az%C3%A9lie-fayolle/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/divergences/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/essai/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/jai-lu/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/liste/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/naomi-novik/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/posts/notules-29/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/scholomance/</loc>
+    <lastmod>2026-12-09T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/bd/</loc>
+    <lastmod>2026-12-05T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/posts/bon-debarras-lea-murawiec/</loc>
+    <lastmod>2026-12-05T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/%C3%A9ditions-2042/</loc>
+    <lastmod>2026-12-05T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/l%C3%A9a-murawiec/</loc>
+    <lastmod>2026-12-05T00:00:00+01:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/alastair-reynolds/</loc>
     <lastmod>2026-11-29T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/au-diable-vauvert/</loc>
     <lastmod>2026-11-29T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/christopher-bouix/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/le-livre-de-poche/</loc>
     <lastmod>2026-11-29T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/les-poches-du-diable/</loc>
     <lastmod>2026-11-29T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/liste/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/notules-30/</loc>
     <lastmod>2026-11-29T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/posts/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/sfff/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/</loc>
-    <lastmod>2026-11-29T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/avis/</loc>
-    <lastmod>2026-11-28T00:00:00+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/revival-stephen-king/</loc>
-    <lastmod>2026-11-28T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/roman/</loc>
     <lastmod>2026-11-28T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/stephen-king/</loc>
@@ -51,9 +120,6 @@
     <lastmod>2026-11-22T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/des-fusees-fabien-benoit/</loc>
-    <lastmod>2026-11-22T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/essai/</loc>
     <lastmod>2026-11-22T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/fabien-benoit/</loc>
@@ -77,20 +143,11 @@
     <loc>http://localhost:1313/carnetslunaires/posts/la-dame-de-la-seine-claire-duvivier/</loc>
     <lastmod>2026-11-21T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/divergences/</loc>
-    <lastmod>2026-11-18T00:00:00+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/s%C3%A9bastien-bourdon/</loc>
     <lastmod>2026-11-18T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/tintin-fascistes-sebastien-bourdon/</loc>
     <lastmod>2026-11-18T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/christian-bourgois-%C3%A9diteur/</loc>
-    <lastmod>2026-11-14T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/club-de-lecture/</loc>
-    <lastmod>2026-11-14T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/club-mort/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
@@ -107,29 +164,11 @@
     <loc>http://localhost:1313/carnetslunaires/tags/libretto/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/listes/</loc>
-    <lastmod>2026-11-14T00:00:00+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/nino-haratischwili/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/olga-tokarczuk/</loc>
     <lastmod>2026-11-14T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/az%C3%A9lie-fayolle/</loc>
-    <lastmod>2026-11-12T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/jai-lu/</loc>
-    <lastmod>2026-11-12T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/naomi-novik/</loc>
-    <lastmod>2026-11-12T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/posts/notules-29/</loc>
-    <lastmod>2026-11-12T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/scholomance/</loc>
-    <lastmod>2026-11-12T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/10-18/</loc>
     <lastmod>2026-11-11T00:00:00+01:00</lastmod>
@@ -145,18 +184,6 @@
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/svetlana-alexievitch/</loc>
     <lastmod>2026-11-11T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/bd/</loc>
-    <lastmod>2026-11-08T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/posts/bon-debarras-lea-murawiec/</loc>
-    <lastmod>2026-11-08T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/%C3%A9ditions-2042/</loc>
-    <lastmod>2026-11-08T00:00:00+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/l%C3%A9a-murawiec/</loc>
-    <lastmod>2026-11-08T00:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/1115/</loc>
     <lastmod>2026-11-07T00:00:00+01:00</lastmod>
@@ -359,9 +386,6 @@
     <loc>http://localhost:1313/carnetslunaires/tags/goliarda-sapienza/</loc>
     <lastmod>2026-09-05T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/lgbt/</loc>
-    <lastmod>2026-09-05T00:00:00+02:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/fabrice-caro/</loc>
     <lastmod>2026-09-02T00:00:00+02:00</lastmod>
   </url><url>
@@ -419,9 +443,6 @@
     <loc>http://localhost:1313/carnetslunaires/tags/terry-pratchett/</loc>
     <lastmod>2026-08-09T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/ann-leckie/</loc>
-    <lastmod>2026-08-05T00:00:00+02:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/mid-year-2026/</loc>
     <lastmod>2026-08-05T00:00:00+02:00</lastmod>
   </url><url>
@@ -459,9 +480,6 @@
     <lastmod>2026-08-01T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/conque-perrine-tripier/</loc>
-    <lastmod>2026-07-25T00:00:00+02:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/folio/</loc>
     <lastmod>2026-07-25T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/perrine-tripier/</loc>
@@ -564,9 +582,6 @@
     <lastmod>2026-06-18T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/royaume-en-peril-thomas-lee/</loc>
-    <lastmod>2026-06-13T00:00:00+02:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/thomas-d.-lee/</loc>
     <lastmod>2026-06-13T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/gl%C3%A9nat/</loc>
@@ -1013,9 +1028,6 @@
     <loc>http://localhost:1313/carnetslunaires/posts/notules-5/</loc>
     <lastmod>2025-08-31T00:00:00+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/emily-st.-john-mandel/</loc>
-    <lastmod>2025-08-09T00:00:00+02:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/la-mer-tranquillite-mandel/</loc>
     <lastmod>2025-08-09T00:00:00+02:00</lastmod>
   </url><url>
@@ -1059,9 +1071,6 @@
     <lastmod>2025-06-07T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/notules-2/</loc>
-    <lastmod>2025-06-07T00:00:00+02:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/tracy-chevalier/</loc>
     <lastmod>2025-06-07T00:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/kopi/</loc>
@@ -1266,9 +1275,6 @@
     <lastmod>2023-04-08T09:42:08+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/la-justice-de-lancillaire-ann-leckie/</loc>
-    <lastmod>2023-04-02T14:26:43+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/carnetslunaires/tags/nouveaux-mill%C3%A9naires/</loc>
     <lastmod>2023-04-02T14:26:43+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/posts/la-porte-des-enfers-laurent-gaude/</loc>
@@ -1500,6 +1506,9 @@
     <lastmod>2021-09-02T10:09:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/semiosis/</loc>
+    <lastmod>2021-09-02T10:09:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnetslunaires/tags/sue-burke/</loc>
     <lastmod>2021-09-02T10:09:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnetslunaires/tags/cycle-de-syffe/</loc>
