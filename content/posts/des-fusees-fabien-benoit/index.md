@@ -4,7 +4,7 @@ date: 2026-12-22
 draft: false
 tags: ['Avis', 'Fabien Benoit', 'Essai', 'Non-fiction', 'Seuil', 'Albertine']
 comments:
-    id: ''
+    id: '3n5asnk2apk2k'
 cover: 
     image: "fusees.jpg"
     hidden: true
