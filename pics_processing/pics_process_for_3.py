@@ -1,10 +1,10 @@
 from PIL import Image, ImageDraw
 
-name = "club-enchante"
+name = "top-2026"
 
-book1 = "/royaume.jpg"
-book2 = "/prodigieuses-creatures.jpg"
-book3 = "/stationeleven.jpg"
+book1 = "/couv_mother.jpg"
+book2 = "/servir.jpg"
+book3 = "/montagne.jpg"
 
 # Paths to your two images
 image1_path = "C:/Users/devos/carnetslunaires/content/posts/" + name + book1
