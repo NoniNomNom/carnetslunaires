@@ -4,7 +4,7 @@ date: 2026-12-26
 draft: false
 tags: ['Liste', "SFFF", "Le Livre De Poche", "Alastair Reynolds", "Au Diable Vauvert", "Les Poches du Diable", 'Christopher Bouix']
 comments:
-    id: ''
+    id: '3n5kyxhnthc2l'
 cover: 
     image: "multicouv.jpg"
     hidden: true
